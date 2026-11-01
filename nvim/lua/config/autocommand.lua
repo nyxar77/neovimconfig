@@ -39,6 +39,16 @@ end, {
 	end,
 })
 
+vim.filetype.add({
+	extension = {
+		luau = "luau",
+	},
+	pattern = {
+		[".*%.server%.lua"] = "luau",
+		[".*%.client%.lua"] = "luau",
+	},
+})
+
 vim.api.nvim_create_autocmd({ "BufEnter", "BufWinEnter" }, {
 	pattern = { "*.hl", "hypr*.conf" },
 	callback = function()

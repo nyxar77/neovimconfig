@@ -27,6 +27,7 @@ require("lz.n").load({
 				},
 				formatters_by_ft = {
 					lua = { "stylua" },
+					luau = { "stylua" },
 					cs = { "csharpier" },
 					python = { "isort", "black" },
 					rust = { "rustfmt" },

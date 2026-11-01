@@ -6,7 +6,6 @@ local servers = {
 	"lua_ls",
 	"nixd",
 	"intelephense",
-	"luau_lsp",
 	-- "eslint",
 	"ts_ls",
 	"biome_ls",

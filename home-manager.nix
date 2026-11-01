@@ -50,6 +50,7 @@ in
       jupynvim
 
       (optionalPlugin easy-dotnet-nvim)
+      (optionalPlugin luau-lsp-nvim)
 
       (optionalPlugin telescope-nvim)
       (optionalPlugin telescope-live-grep-args-nvim)
@@ -238,6 +239,7 @@ in
       # Assembly / Luau / Solidity
       asm-lsp
       luau-lsp
+      rojo
       vscode-solidity-server
 
       # Markdown / Typst / LaTeX
