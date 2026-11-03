@@ -44,6 +44,7 @@ local filetypes = {
 	"tsx",
 	"typescript",
 	"typescriptreact",
+	"svelte",
 	"typst",
 	"xml",
 	"yaml",

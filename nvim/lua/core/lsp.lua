@@ -30,6 +30,7 @@ local servers = {
 	"texlab",
 	"tinymist",
 	"rust_analyzer",
+	"svelte",
 }
 
 for _, server in ipairs(servers) do

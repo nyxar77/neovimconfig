@@ -116,6 +116,7 @@ in
           yaml
           yuck
           zig
+          svelte
         ]
       ))
 
@@ -184,6 +185,7 @@ in
       biome
       css-variables-language-server
       graphql-language-service-cli
+      svelte-language-server
 
       # JSON/YAML
       yaml-language-server
