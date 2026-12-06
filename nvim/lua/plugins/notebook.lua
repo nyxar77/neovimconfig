@@ -19,7 +19,7 @@ vim.lsp.config("basedpyright", {
 
 require("jupynvim").setup({
 	log_level = "info",
-	image_renderer = "placeholder",
+	-- image_renderer = "kitty",
 	keymaps = {
 		run_advance_alt = false,
 		run_stay = "<leader>nr",
