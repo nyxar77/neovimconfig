@@ -9,7 +9,7 @@
   };
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     easy-dotnet = {
@@ -18,7 +18,7 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -50,14 +50,14 @@
             config."allowUnfreePredicate" =
               pkg:
               builtins.elem (prev.lib.getName pkg) [
-                "antigravity-cli"
-                "codex"
+                # "antigravity-cli"
+                # "codex"
                 "harpoon-lualine"
               ];
           };
         in
         {
-          inherit (unstablePkgs) antigravity-cli codex;
+          inherit (unstablePkgs) antigravity-cli codex python315;
           inherit (unstablePkgs)
             csharpier
             roslyn-ls

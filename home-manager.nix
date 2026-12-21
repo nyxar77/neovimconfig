@@ -254,8 +254,8 @@ in
       hyprls
 
       # agents
-      antigravity-cli
-      codex
+      # antigravity-cli
+      # codex
     ];
   };
 
